@@ -10,7 +10,7 @@ export default function Problem() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[150%] bg-[radial-gradient(circle_at_center,rgba(0,229,255,0.06)_0%,transparent_60%)] pointer-events-none" />
       
       <div className="max-w-4xl w-full relative z-10">
-        <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-20 text-center">
+        <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold tracking-tight mb-12 md:mb-20 text-center">
           <AnimatedText text="El problema no siempre" className="block text-white" />
           <AnimatedText text="es la estrategia." startDelay={0.32} className="block bg-gradient-to-r from-brand-accent to-brand-accent/40 bg-clip-text text-transparent" />
         </h2>

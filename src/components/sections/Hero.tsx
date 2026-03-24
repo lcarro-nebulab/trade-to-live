@@ -35,28 +35,28 @@ export default function Hero() {
       {/* Bottom fade */}
       <div aria-hidden className="absolute bottom-0 left-0 right-0 h-40 z-0 pointer-events-none bg-gradient-to-t from-black to-transparent" />
 
-      <div className="max-w-6xl mx-auto w-full relative z-10 pt-24 pb-20">
+      <div className="max-w-6xl mx-auto w-full relative z-10 pt-20 pb-16 md:pt-24 md:pb-20">
         {/* Label */}
         <motion.div
           initial={{ opacity: 0, x: -14 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="flex items-center gap-3 mb-14"
+          className="flex items-center gap-3 mb-10 md:mb-14"
         >
-          <span className="w-8 h-px bg-[#00D2FF]" />
-          <span className="text-xs font-mono tracking-[0.2em] text-[#00D2FF] uppercase drop-shadow-[0_0_8px_rgba(0,210,255,0.5)]">
+          <span className="w-6 h-px bg-[#00D2FF]" />
+          <span className="text-[10px] md:text-xs font-mono tracking-[0.2em] text-[#00D2FF] uppercase drop-shadow-[0_0_8px_rgba(0,210,255,0.5)]">
             Day trading · Scalping · Psicotrading
           </span>
         </motion.div>
 
         {/* Headline */}
-        <h1 className="text-5xl md:text-8xl font-bold tracking-tight leading-[1.05] mb-10">
+        <h1 className="text-4xl sm:text-5xl md:text-8xl font-bold tracking-tight leading-[1.05] mb-8 md:mb-10">
           <AnimatedText 
             text="Trading con" 
             startDelay={0.05} 
             className="block text-white" 
           />
-          <div className="flex flex-wrap gap-x-4">
+          <div className="flex flex-wrap gap-x-3 md:gap-x-4">
             <AnimatedText 
               text="técnica y" 
               startDelay={0.3} 
@@ -71,7 +71,7 @@ export default function Hero() {
           <AnimatedText
             text="Control emocional."
             startDelay={0.8}
-            className="block text-zinc-400 mt-4 text-4xl md:text-6xl"
+            className="block text-zinc-400 mt-2 md:mt-4 text-2xl sm:text-3xl md:text-6xl"
           />
         </h1>
 
@@ -80,7 +80,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 16, filter: 'blur(4px)' }}
           animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
           transition={{ delay: 1.15, duration: 0.6, ease: 'easeOut' }}
-          className="max-w-lg text-lg md:text-xl text-zinc-300 mb-14 font-light leading-relaxed"
+          className="max-w-lg text-base md:text-xl text-zinc-300 mb-10 md:mb-14 font-light leading-relaxed"
         >
           Bienvenido a la manera más difícil de hacer plata fácil. Profesionales para traders 
           discrecionales que buscan estructura, bitácora y consistencia real.

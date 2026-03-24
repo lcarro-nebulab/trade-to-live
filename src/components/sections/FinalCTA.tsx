@@ -31,14 +31,14 @@ export default function FinalCTA() {
         }}
       />
       
-      <div className="max-w-3xl w-full relative z-10">
-        <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-8">
+      <div className="max-w-3xl w-full relative z-10 px-2 md:px-0">
+        <h2 className="text-3xl md:text-6xl font-bold tracking-tight mb-6 md:mb-8">
           <AnimatedText text="Elevá tu criterio" className="block text-white" />
           <AnimatedText text="institucional." startDelay={0.3} className="block text-brand-accent" />
         </h2>
 
         <ScrollReveal delay={0.2}>
-          <p className="text-lg md:text-xl text-zinc-400 font-light mb-12 max-w-xl mx-auto">
+          <p className="text-base md:text-xl text-zinc-400 font-light mb-10 md:mb-12 max-w-xl mx-auto">
             Empezar a operar con más claridad. Entrar a la comunidad.
           </p>
         </ScrollReveal>

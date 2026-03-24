@@ -18,11 +18,11 @@ export default function Audience() {
           <AnimatedText text="Esto es para vos si..." className="block text-white" />
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg md:text-xl text-zinc-400 font-light">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg text-zinc-400 font-light">
           {items.map((item, i) => (
             <ScrollReveal key={item.num} delay={i * 0.1}>
-              <div className="flex items-center gap-6 p-8 rounded-2xl glass border-white/10 hover:border-brand-accent/30 transition-all duration-500 group">
-                <span className="text-3xl font-mono text-brand-accent/20 group-hover:text-brand-accent/50 transition-colors shrink-0">{item.num}</span>
+              <div className="flex items-center gap-4 md:gap-6 p-6 md:p-8 rounded-2xl glass border-white/10 hover:border-brand-accent/30 transition-all duration-500 group">
+                <span className="text-2xl md:text-3xl font-mono text-brand-accent/20 group-hover:text-brand-accent/50 transition-colors shrink-0">{item.num}</span>
                 <p className="group-hover:text-white transition-colors">{item.text}</p>
               </div>
             </ScrollReveal>
