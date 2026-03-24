@@ -63,34 +63,41 @@ export default function Navbar() {
 
       {open ? (
         <div className="md:hidden border-t border-[#111] bg-[#000000]">
-          <div className="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-3 text-sm">
+          <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col gap-4 text-sm">
             <Link
               href="#metodo"
               onClick={() => setOpen(false)}
-              className="text-[#94a3b8] hover:text-[#00D2FF] transition-colors"
+              className="text-zinc-300 hover:text-[#00D2FF] transition-colors"
             >
               Método
             </Link>
             <Link
               href="#comunidad"
               onClick={() => setOpen(false)}
-              className="text-[#94a3b8] hover:text-[#00D2FF] transition-colors"
+              className="text-zinc-300 hover:text-[#00D2FF] transition-colors"
             >
               Comunidad
             </Link>
             <Link
               href="#para-quien"
               onClick={() => setOpen(false)}
-              className="text-[#94a3b8] hover:text-[#00D2FF] transition-colors"
+              className="text-zinc-300 hover:text-[#00D2FF] transition-colors"
             >
               Para quién
             </Link>
             <Link
               href="#about"
               onClick={() => setOpen(false)}
-              className="text-[#94a3b8] hover:text-[#00D2FF] transition-colors"
+              className="text-zinc-300 hover:text-[#00D2FF] transition-colors"
             >
               Sobre mí
+            </Link>
+            <Link
+              href="#contacto"
+              onClick={() => setOpen(false)}
+              className="mt-1 px-5 py-3 bg-[#00D2FF] text-black font-semibold rounded text-center hover:bg-[#33DDFF] transition-colors"
+            >
+              Sumarme
             </Link>
           </div>
         </div>

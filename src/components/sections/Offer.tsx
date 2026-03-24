@@ -12,13 +12,13 @@ export default function Offer() {
         </h2>
 
         <ScrollReveal delay={0.2}>
-          <p className="text-xl text-zinc-400 font-light mb-3 max-w-2xl mx-auto">
+          <p className="text-base md:text-xl text-zinc-400 font-light mb-2 md:mb-3 max-w-2xl mx-auto">
             Un espacio para trabajar operativa, criterio y control emocional.
           </p>
         </ScrollReveal>
 
         <ScrollReveal delay={0.3}>
-          <p className="text-lg text-zinc-500 font-light mb-16 max-w-2xl mx-auto">
+          <p className="text-sm md:text-lg text-zinc-500 font-light mb-10 md:mb-16 max-w-2xl mx-auto">
             Comunidad para traders que quieren tomarse esto en serio.
           </p>
         </ScrollReveal>
